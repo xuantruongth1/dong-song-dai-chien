@@ -1,0 +1,4 @@
+# pnpm 11 reads build-script permissions here, not from package.json.
+allowBuilds:
+  electron: true
+  esbuild: true

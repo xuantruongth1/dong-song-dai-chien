@@ -1,0 +1,1828 @@
+{
+  "version": 5,
+  "verifiedOn": "2026-11-07",
+  "source": "Gift names, coin values and TikTok IDs verified for the MT catalog; see README.md.",
+  "defaultGiftIcons": {
+    "Rose": "rose",
+    "TikTok": "tiktok",
+    "Ice Cream": "ice-cream",
+    "Birthday Cake": "birthday",
+    "Finger Heart": "finger-heart",
+    "Doughnut": "doughnut"
+  },
+  "icons": [
+    {
+      "id": "rose",
+      "name": "Hoa hồng",
+      "coins": 1,
+      "tiktokGiftId": "5655",
+      "file": "icons/rose.png",
+      "transparentFile": "transparent/rose.webp",
+      "sha256": "1abda75d88f9b0d743a2f02d1e05ecd9c384d9131690479b43f3f6cda194f8ac",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-06"
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "coins": 1,
+      "tiktokGiftId": "5269",
+      "file": "icons/tiktok.png",
+      "transparentFile": "transparent/tiktok.webp",
+      "sha256": "078fff9a5788ab99f4559e1d40a567c918e71a78e6529be08e6bc5e8ab473390",
+      "priceStatus": "previous-screenshot",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "tiktok",
+        "catalogCoins": 1,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/TikTok%205269.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "gg",
+      "name": "GG",
+      "coins": 1,
+      "tiktokGiftId": "6064",
+      "file": "icons/gg.png",
+      "transparentFile": "transparent/gg.webp",
+      "sha256": "266dd9aaa8ad378742ba546ff45ada724e1c8fbe84fa19f2e0c14b2c033da46f",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "gg",
+        "catalogCoins": 1,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/GG%206064.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "gamepad",
+      "name": "Tay cầm chơi…",
+      "coins": 100,
+      "tiktokGiftId": "7569",
+      "file": "icons/gamepad.png",
+      "transparentFile": "transparent/gamepad.webp",
+      "sha256": "e2fa745fd0d8cfcadd42b25d5aaa5cbe4967b5f78c6256cb798bd4c4eb63c10c",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://bettertok.app/tools/gift-calculator",
+        "sourceCatalog": "bettertok-catalog-20251226",
+        "catalogName": "Game Controller",
+        "catalogCoins": 100,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/20ec0eb50d82c2c445cb8391fd9fe6e2~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "finger-heart",
+      "name": "Bắn tim",
+      "coins": 5,
+      "tiktokGiftId": "5487",
+      "file": "icons/finger-heart.png",
+      "transparentFile": "transparent/finger-heart.webp",
+      "sha256": "a4c03cf8e91829d51d5a3d594dd6d530c1f99a117c1cadf7893f293deac94dfa",
+      "priceStatus": "previous-screenshot",
+      "idVerifiedOn": "2026-11-06"
+    },
+    {
+      "id": "eye",
+      "name": "Mắt đôi mắt",
+      "coins": 1,
+      "tiktokGiftId": "1374221",
+      "file": "icons/eye.png",
+      "transparentFile": "transparent/eye.webp",
+      "sha256": "d4fb657da9c51ccb5ba4c3fb6c742a865c98575cad527f3d410ccd8019351b8c",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Eye for an Eye",
+        "catalogCoins": 1,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/f13894e35ea4efa123d1f8475bd5349f.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "rosa",
+      "name": "Rosa",
+      "coins": 10,
+      "tiktokGiftId": "8913",
+      "file": "icons/rosa.png",
+      "transparentFile": "transparent/rosa.webp",
+      "sha256": "110c0477736136060d1ff41f0bd17f66a2fce1d4ec40270a4c97c1838e857093",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "rosa",
+        "catalogCoins": 10,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Rosa%208913.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "pig",
+      "name": "Chú heo may mắn",
+      "coins": 10,
+      "tiktokGiftId": "8825",
+      "file": "icons/pig.png",
+      "transparentFile": "transparent/pig.webp",
+      "sha256": "a7484729922ab4d9f6b637848fd8f3678dea402d6cc5b1c59ce5b25700587e45",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-06"
+    },
+    {
+      "id": "love-you",
+      "name": "Yêu bạn",
+      "coins": 1,
+      "tiktokGiftId": "15231",
+      "file": "icons/love-you.png",
+      "transparentFile": "transparent/love-you.webp",
+      "sha256": "ff8700b08d4d629c362a76df6c36c68b670f5be08c360df5576d5594fc4774df",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "love you so much",
+        "catalogCoins": 1,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Love%20you%20so%20much%2015231.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "thumb-cat",
+      "name": "Đỉnh",
+      "coins": 1,
+      "tiktokGiftId": "15232",
+      "file": "icons/thumb-cat.png",
+      "transparentFile": "transparent/thumb-cat.webp",
+      "sha256": "6838b8d95d4e7693dcf798f6a57ff4326f04d4fc2210278c7d45103b11e7220d",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "you're awesome",
+        "catalogCoins": 1,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Youre%20awesome%2015232.png",
+        "sourceRegions": "es th my jp id tw us vn"
+      }
+    },
+    {
+      "id": "reaction",
+      "name": "Phản ứng quá lố",
+      "coins": 5,
+      "tiktokGiftId": "19447",
+      "file": "icons/reaction.png",
+      "transparentFile": "transparent/reaction.webp",
+      "sha256": "27017e85f82e675aed59f793aca7fce341cde51fbd4400cdb99cee4089156ba0",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "overreact",
+        "catalogCoins": 5,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Overreact%2019447.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "doughnut",
+      "name": "Bánh vòng",
+      "coins": 30,
+      "tiktokGiftId": "5879",
+      "file": "icons/doughnut.png",
+      "transparentFile": "transparent/doughnut.webp",
+      "sha256": "63f95f87fe74e6869859d3454339ef2a69038f7a425dbcb076f9c5c8b975cfac",
+      "idVerifiedOn": "2026-11-06"
+    },
+    {
+      "id": "no-comment",
+      "name": "Miễn bình luận",
+      "coins": 20,
+      "tiktokGiftId": "1473091",
+      "file": "icons/no-comment.png",
+      "transparentFile": "transparent/no-comment.webp",
+      "sha256": "e7ce2905b9147ac3ed6bed7b61f2964ac9e20a62b3b5cd184b02757adf24315d",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "No Comment",
+        "catalogCoins": 20,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/a33ba0fc5a5f72d0c4bf65ba91db2f39.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "huh",
+      "name": "Hả?",
+      "coins": 20,
+      "tiktokGiftId": "1473093",
+      "file": "icons/huh.png",
+      "transparentFile": "transparent/huh.webp",
+      "sha256": "0ec3200d30e0539904eaf8ab4fe55f79ea0ca88e1f848ba1aab5212e1ad0168a",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Huh?",
+        "catalogCoins": 20,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/6493d7a8418c9046e09a09bacb78719a.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "rage",
+      "name": "Chế độ cuồng…",
+      "coins": 20,
+      "tiktokGiftId": "1473095",
+      "file": "icons/rage.png",
+      "transparentFile": "transparent/rage.webp",
+      "sha256": "49bcbed93ac74808e5564b23d41b4fbeb1149367839e646d0001ce3389d560f5",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Rage Mode",
+        "catalogCoins": 20,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/86134d21ae64d559e525abcec9843686.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "blush",
+      "name": "Má hồng nhỏ",
+      "coins": 20,
+      "tiktokGiftId": "1473096",
+      "file": "icons/blush.png",
+      "transparentFile": "transparent/blush.webp",
+      "sha256": "6c0b95b907a3a7d85210918c912d6ead417f331112666ef16b6f0523972b87f4",
+      "priceStatus": "previous-screenshot",
+      "idVerifiedOn": "2026-11-06"
+    },
+    {
+      "id": "lol",
+      "name": "LOL",
+      "coins": 20,
+      "tiktokGiftId": "1473098",
+      "file": "icons/lol.png",
+      "transparentFile": "transparent/lol.webp",
+      "sha256": "18c53894820cfd0648497a71f88684dc19964c3493d5b6c0afd407cb22da66ee",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "LOL",
+        "catalogCoins": 20,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/00063dbbcc2af199b51d388ae5e2c099.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "peach",
+      "name": "quả đào",
+      "coins": 5,
+      "tiktokGiftId": "10961",
+      "file": "icons/peach.png",
+      "transparentFile": "transparent/peach.webp",
+      "sha256": "631f4b798d501f2f403d21566bdcb51d1b13b89bb6c1c5374be83c8b808ea45b",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "peach",
+        "catalogCoins": 5,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Peach%2010961.png",
+        "sourceRegions": "vn"
+      }
+    },
+    {
+      "id": "ice-cream",
+      "name": "Kem ốc quế",
+      "coins": 1,
+      "tiktokGiftId": "5827",
+      "file": "icons/ice-cream.png",
+      "transparentFile": "transparent/ice-cream.webp",
+      "sha256": "9b32f32f0aae505d170857b2a3c5c0b354ba4d7b2334b3a2f2c210691b0653a8",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "ice cream cone",
+        "catalogCoins": 1,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Ice%20Cream%20Cone%205827.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "clover",
+      "name": "Cỏ bốn lá",
+      "coins": 10,
+      "tiktokGiftId": "9875",
+      "file": "icons/clover.png",
+      "transparentFile": "transparent/clover.webp",
+      "sha256": "3167a444380fe527bb543390c840a8ba5d36fdee7e9d9e01b29b962ba8e7aced",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-06"
+    },
+    {
+      "id": "friendship",
+      "name": "Vòng cổ tình bạn",
+      "coins": 10,
+      "tiktokGiftId": "9947",
+      "file": "icons/friendship.png",
+      "transparentFile": "transparent/friendship.webp",
+      "sha256": "2a090605e887b77ca82ad18dca3828154c3d719706e9b27f7c1c1d3313307b27",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "friendship necklace",
+        "catalogCoins": 10,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Friendship%20Necklace%209947.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "bing-chilling",
+      "name": "Bing Chilling",
+      "coins": 5,
+      "tiktokGiftId": "7412",
+      "file": "icons/bing-chilling.png",
+      "transparentFile": "transparent/bing-chilling.webp",
+      "sha256": "800bd6d149c2ae4cc0a8ff5e472893024372afee62b467a9aefda32b5d143eaf",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "ice cream",
+        "catalogCoins": 5,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Ice%20cream%207412.png",
+        "sourceRegions": "vn"
+      }
+    },
+    {
+      "id": "little-kisses",
+      "name": "little kisses",
+      "coins": 20,
+      "tiktokGiftId": "17465",
+      "file": "icons/little-kisses.png",
+      "transparentFile": "transparent/little-kisses.webp",
+      "sha256": "18eb8f42f6b5c46e75f2cf816e9045ffb3ce45e65105e8d59cae24561d62a8b7",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-06"
+    },
+    {
+      "id": "football",
+      "name": "Trái bóng xoáy",
+      "coins": 5,
+      "tiktokGiftId": "105781",
+      "file": "icons/football.png",
+      "transparentFile": "transparent/football.webp",
+      "sha256": "752f3648edf489614d9861bedb8ee1f0edf95f7dea7472edd56b1e3d5d35f40c",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Spinning Soccer",
+        "catalogCoins": 5,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/74a30ed3492d3e7d317efe7e10c3ba51.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "ok",
+      "name": "OK",
+      "coins": 5,
+      "tiktokGiftId": "8635",
+      "file": "icons/ok.png",
+      "transparentFile": "transparent/ok.webp",
+      "sha256": "93d4ec5b9a148539c47dee061a8edd89ce57cac48476de3b43ec4785bd228bc7",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "okay",
+        "catalogCoins": 5,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Okay%208635.png",
+        "sourceRegions": "vn"
+      }
+    },
+    {
+      "id": "perfume",
+      "name": "Nước hoa",
+      "coins": 20,
+      "tiktokGiftId": "5658",
+      "file": "icons/perfume.png",
+      "transparentFile": "transparent/perfume.webp",
+      "sha256": "4e47dfced8ef52880e625db9f9a6870b04b9a5023f5481a99e980d256ddba043",
+      "priceStatus": "visible",
+      "idEvidence": {}
+    },
+    {
+      "id": "understand",
+      "name": "Hiểu ý tôi chứ",
+      "coins": 1,
+      "tiktokGiftId": "19446",
+      "file": "icons/understand.png",
+      "transparentFile": "transparent/understand.webp",
+      "sha256": "02e412bc04ba8121859fcf4c39975a894725361cb2b240d37b2e067da573479e",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "wink wink",
+        "catalogCoins": 1,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Wink%20wink%2019446.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "love-scent",
+      "name": "Hương tình yêu",
+      "coins": 5,
+      "tiktokGiftId": "919386",
+      "file": "icons/love-scent.png",
+      "transparentFile": "transparent/love-scent.webp",
+      "sha256": "eef86339df779c8ba558fa47f3203b07579bc4215c532fa088e328adfe57210a",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Love in Scent",
+        "catalogCoins": 5,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/374430f1a9035c2f78ab0f918bf5df40.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "im-yours",
+      "name": "I'm Yours",
+      "coins": 10,
+      "tiktokGiftId": "1137734",
+      "file": "icons/im-yours.png",
+      "transparentFile": "transparent/im-yours.webp",
+      "sha256": "bc73442957766e1889cba0563906c83ab6f3ab970ec720c83f5fa7df43b05a55",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://webcast.tiktok.com/webcast/gift/list/",
+        "sourceCatalog": "tiktok-archive-20261106",
+        "catalogName": "I'm Yours",
+        "catalogCoins": 10,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/49436b0d7aa07cb610d84259cbddf806.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "snail",
+      "name": "Chuyển động chậm",
+      "coins": 10,
+      "tiktokGiftId": "19448",
+      "file": "icons/snail.png",
+      "transparentFile": "transparent/snail.webp",
+      "sha256": "aa068488c8585a44660ec7d49ec825061017201a76fb572f054c2a68d3190449",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "slow motion",
+        "catalogCoins": 10,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Slow%20motion%2019448.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "finger-music",
+      "name": "Ngón tay thần…",
+      "coins": 6,
+      "tiktokGiftId": "118812",
+      "file": "icons/finger-music.png",
+      "transparentFile": "transparent/finger-music.webp",
+      "sha256": "0daf318462ba3bdc0a8e4b0dea8a2d43e01b5ec8c8543b04d9dc4481da09f72a",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "divine fingers",
+        "catalogCoins": 6,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Divine%20Fingers%20118812.png",
+        "sourceRegions": "vn"
+      }
+    },
+    {
+      "id": "name",
+      "name": "Xướng tên",
+      "coins": 5,
+      "tiktokGiftId": "19445",
+      "file": "icons/name.png",
+      "transparentFile": "transparent/name.webp",
+      "sha256": "feebbe4038020e70aa43646edc96d7df8de3a05458dc00d915f6f68828560313",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "name shoutout",
+        "catalogCoins": 5,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Name%20shoutout%2019445.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "birthday",
+      "name": "Bánh sinh nhật",
+      "coins": 1,
+      "tiktokGiftId": "9340",
+      "file": "icons/birthday.png",
+      "transparentFile": "transparent/birthday.webp",
+      "sha256": "379a328ce19e2fffe51b7ae0eddcb614fcc10db7744254e8943f94003ccb3937",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "birthday cake",
+        "catalogCoins": 1,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Birthday%20Cake%209340.png",
+        "sourceRegions": "vn"
+      }
+    },
+    {
+      "id": "microphone",
+      "name": "Pop",
+      "coins": 1,
+      "tiktokGiftId": "19438",
+      "file": "icons/microphone.png",
+      "transparentFile": "transparent/microphone.webp",
+      "sha256": "0af26947d7c2d91c03618ae1da7786edcaeb735efb9d7502b9c280cf9f52a09b",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "pop",
+        "catalogCoins": 1,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Pop%2019438.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "glow-stick",
+      "name": "Que phát sáng",
+      "coins": 1,
+      "tiktokGiftId": "6788",
+      "file": "icons/glow-stick.png",
+      "transparentFile": "transparent/glow-stick.webp",
+      "sha256": "e46023ef73f7e1611bd89f70318fa9382c64e251ee7dccdfbc8ac440b566b0ce",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "glow stick",
+        "catalogCoins": 1,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Glow%20Stick%206788.png",
+        "sourceRegions": "es th my jp id tw kr vn"
+      }
+    },
+    {
+      "id": "coffee",
+      "name": "Cà phê phin",
+      "coins": 10,
+      "tiktokGiftId": "10138",
+      "file": "icons/coffee.png",
+      "transparentFile": "transparent/coffee.webp",
+      "sha256": "2912a18b28400a250d7c69f4f7a5899fb8886f8900efb66ce5aa0b7b4f26dc7a",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "drip brewing",
+        "catalogCoins": 10,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Drip%20Brewing%2010138.png",
+        "sourceRegions": "vn"
+      }
+    },
+    {
+      "id": "tea",
+      "name": "Giai điệu trà mate",
+      "coins": 1,
+      "tiktokGiftId": "1167769",
+      "file": "icons/tea.png",
+      "transparentFile": "transparent/tea.webp",
+      "sha256": "af22dcb4db6a6425e51739ed788039dd01ca2e47d71c377d4ffb15fc1454bf7f",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Mate Melody",
+        "catalogCoins": 1,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/3e5b02d8d9c035d7df162fdd3eb7159b.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "street-artist",
+      "name": "Nghệ sĩ đường phố G.O…",
+      "coins": 20,
+      "tiktokGiftId": "626064",
+      "file": "icons/street-artist.png",
+      "transparentFile": "transparent/street-artist.webp",
+      "sha256": "beff32e8d6ccf43a083b054e941ef577337faaa8ec01464037aa08e7467e845d",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "G.O.A.T. Busker",
+        "catalogCoins": 20,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/a9ff60f42b278cc1e8278139dfebfca2.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "drum",
+      "name": "Nhịp trống Mirwas",
+      "coins": 1,
+      "tiktokGiftId": "1347121",
+      "file": "icons/drum.png",
+      "transparentFile": "transparent/drum.webp",
+      "sha256": "c90401879944a5a5af4bff218dfa1bc281a7583b4d9a652ff51cd8b3f96a6232",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Mirwas Beat",
+        "catalogCoins": 1,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/afb61610b91baf60487c427d96fbecf4.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "travel",
+      "name": "Vé hành trình",
+      "coins": 10,
+      "tiktokGiftId": "15063",
+      "file": "icons/travel.png",
+      "transparentFile": "transparent/travel.webp",
+      "sha256": "fa0e820889ebd6f6c33eff2d2a6ba01b17281fb4785c299772b1d0ac3b64c74d",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "journey pass",
+        "catalogCoins": 10,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Journey%20Pass%2015063.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "dallah",
+      "name": "Dallah chào mừng",
+      "coins": 1,
+      "tiktokGiftId": "919346",
+      "file": "icons/dallah.png",
+      "transparentFile": "transparent/dallah.webp",
+      "sha256": "d56d0eae50068ecdd7e4a5f8b925e456dca5e2456bdce612e550b2ff88310c28",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Welcome Dallah",
+        "catalogCoins": 1,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/1b65232470d2c0a9f85cfbc70b38307b.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "bravo",
+      "name": "Hoan hô!",
+      "coins": 15,
+      "tiktokGiftId": "19443",
+      "file": "icons/bravo.png",
+      "transparentFile": "transparent/bravo.webp",
+      "sha256": "254d365bbaa7b8514e9eb261dedb9d42214bd1a58b47ace0d65874b9a940dcf8",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "bravo!",
+        "catalogCoins": 15,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Bravo%2019443.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "shooting-star",
+      "name": "Ngôi sao mới nổi",
+      "coins": 99,
+      "tiktokGiftId": "14239",
+      "file": "icons/shooting-star.png",
+      "transparentFile": "transparent/shooting-star.webp",
+      "sha256": "6e3575774f4f5959c3bb976841f969e875a4df9514371cfc8d6beab02287d474",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "rising star",
+        "catalogCoins": 99,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Rising%20Star%2014239.png",
+        "sourceRegions": "vn"
+      }
+    },
+    {
+      "id": "night-star",
+      "name": "Sao đêm",
+      "coins": 199,
+      "tiktokGiftId": "13464",
+      "file": "icons/night-star.png",
+      "transparentFile": "transparent/night-star.webp",
+      "sha256": "b19fcbd625e1b84fc5f547574291f94d44b9653257c728a2c6bc3cdd5ab64671",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "night star",
+        "catalogCoins": 199,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Night%20Star%2013464.png",
+        "sourceRegions": "vn"
+      }
+    },
+    {
+      "id": "star-spirit",
+      "name": "Tiểu tinh tú",
+      "coins": 100,
+      "tiktokGiftId": "13462",
+      "file": "icons/star-spirit.png",
+      "transparentFile": "transparent/star-spirit.webp",
+      "sha256": "7709100aea316ef8a50820a1d5e5b57bb07529e5920908e79a9b17cf550c6baa",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "mini star",
+        "catalogCoins": 100,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Mini%20Star%2013462.png",
+        "sourceRegions": "vn"
+      }
+    },
+    {
+      "id": "heart-team",
+      "name": "Phe người Trái Đất",
+      "coins": 100,
+      "tiktokGiftId": "544015",
+      "file": "icons/heart-team.png",
+      "transparentFile": "transparent/heart-team.webp",
+      "sha256": "c98633fc370176b562a04c84ac86254a9451f6cfaf3a7fe3d4a03a0c9f1942ec",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Heart My Earthling",
+        "catalogCoins": 100,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/961a2505041f9db4d47b9b27ef729bb3.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "corgi",
+      "name": "Chó Corgi",
+      "coins": 299,
+      "tiktokGiftId": "6267",
+      "file": "icons/corgi.png",
+      "transparentFile": "transparent/corgi.webp",
+      "sha256": "fcd155ac3e3f9be249c22d8019c96bd637a5b26b4608b7d75564eb6e5c05cf3a",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "corgi",
+        "catalogCoins": 299,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Corgi%206267.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "together",
+      "name": "Mãi bên nhau",
+      "coins": 199,
+      "tiktokGiftId": "17667",
+      "file": "icons/together.png",
+      "transparentFile": "transparent/together.webp",
+      "sha256": "81ed04e1d2fca468e3e920be19ae23d940ea368eb5855c22c2d7957d774147df",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "side by side",
+        "catalogCoins": 199,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Side%20by%20Side%2017667.png",
+        "sourceRegions": "vn"
+      }
+    },
+    {
+      "id": "super-gg",
+      "name": "GG siêu khủng",
+      "coins": 100,
+      "tiktokGiftId": "12988",
+      "file": "icons/super-gg.png",
+      "transparentFile": "transparent/super-gg.webp",
+      "sha256": "1b181165b6ddc0c7cd4a63b2f2df5ea5602336a1ea2b41653d5c16680728c9bb",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://bettertok.app/tools/gift-calculator",
+        "sourceCatalog": "bettertok-catalog-20251226",
+        "catalogName": "Super GG",
+        "catalogCoins": 100,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/resource/cbd7588c53ec3df1af0ed6d041566362.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "accordion",
+      "name": "Accordion hội hè",
+      "coins": 99,
+      "tiktokGiftId": "282739",
+      "file": "icons/accordion.png",
+      "transparentFile": "transparent/accordion.webp",
+      "sha256": "c21c5e69bdff6333a97c75ae94b11cbb987c8eeb276b989d6111394d6d7dd201",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Fiesta Accordion",
+        "catalogCoins": 99,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/17a67910f870b568f95433eb31fd7b8b.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "guitar",
+      "name": "Đàn guitar Groove",
+      "coins": 99,
+      "tiktokGiftId": "232593",
+      "file": "icons/guitar.png",
+      "transparentFile": "transparent/guitar.webp",
+      "sha256": "ee4034e1b997a134c8c2770b0a3bb4adce2685e0446ed6fdfdf0e391509b33e2",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Groove Guitar",
+        "catalogCoins": 99,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/c0a2578376807945b44568eb1dfdec7f.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "love-flower",
+      "name": "Bóng Tình Yêu",
+      "coins": 500,
+      "tiktokGiftId": "10017",
+      "file": "icons/love-flower.png",
+      "transparentFile": "transparent/love-flower.webp",
+      "sha256": "cdacedd014fe213b90c661d999014ed04a5fbee3ea20fe3bdbc9428d1d3248e3",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "love balloon",
+        "catalogCoins": 500,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Love%20Balloon%2010017.png",
+        "sourceRegions": "vn"
+      }
+    },
+    {
+      "id": "money-gun",
+      "name": "Súng bắn tiền",
+      "coins": 500,
+      "tiktokGiftId": "7168",
+      "file": "icons/money-gun.png",
+      "transparentFile": "transparent/money-gun.webp",
+      "sha256": "987916aea82fe351b8c45f886bc3a26705ddfcdb23c37981bcaa191f9944668a",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "money gun",
+        "catalogCoins": 500,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Money%20Gun%207168.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "master",
+      "name": "Bậc thầy bàn mixer",
+      "coins": 99,
+      "tiktokGiftId": "1328548",
+      "file": "icons/master.png",
+      "transparentFile": "transparent/master.webp",
+      "sha256": "6eb063634e06eb07360a8372a3724991553e49798b403459085d9a0c2acbff19",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Pad Master",
+        "catalogCoins": 99,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/bc20a01a2f9562c3942ca82cf2b0f8e3.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "flute",
+      "name": "Sáo Quena gió thoảng",
+      "coins": 99,
+      "tiktokGiftId": "1167765",
+      "file": "icons/flute.png",
+      "transparentFile": "transparent/flute.webp",
+      "sha256": "2892ddccc46dd9f2208d5abe79ad95cfbafa48679d2a25904248eadc19264bd3",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Breeze Quena",
+        "catalogCoins": 99,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/3d278126fbf06e0504766f06856a5cdc.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "cat",
+      "name": "Mèo",
+      "coins": 222,
+      "tiktokGiftId": "18708",
+      "file": "icons/cat.png",
+      "transparentFile": "transparent/cat.webp",
+      "sha256": "f531302aebebbe229adf57947e51c86f0fd63d4a530c22753fb04ac0a95c9767",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "cat",
+        "catalogCoins": 222,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Cat%2018708.png",
+        "sourceRegions": "vn"
+      }
+    },
+    {
+      "id": "boxing",
+      "name": "Găng tay đấm…",
+      "coins": 299,
+      "tiktokGiftId": "6007",
+      "file": "icons/boxing.png",
+      "transparentFile": "transparent/boxing.webp",
+      "sha256": "c27a2db82cc9ec953aac656de99241095ba854f1971712eca43b2b81d6a4c904",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "boxing gloves",
+        "catalogCoins": 299,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Boxing%20Gloves%206007.png",
+        "sourceRegions": "es my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "sparkler",
+      "name": "Pháo bông que",
+      "coins": 199,
+      "tiktokGiftId": "14866",
+      "file": "icons/sparkler.png",
+      "transparentFile": "transparent/sparkler.webp",
+      "sha256": "9b883ae977081f3db1640e25685c6796d49fa41b740061e5d72422079c8e3310",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "sparklers",
+        "catalogCoins": 199,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Sparklers%2014866.png",
+        "sourceRegions": "vn"
+      }
+    },
+    {
+      "id": "crush",
+      "name": "Phải lòng dàn…",
+      "coins": 299,
+      "tiktokGiftId": "13903",
+      "file": "icons/crush.png",
+      "transparentFile": "transparent/crush.webp",
+      "sha256": "30ac5e9ad5165a16e2937476f349dba84f54920977983a9521adb0459af7c2fa",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "falling for you",
+        "catalogCoins": 299,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Falling%20For%20You%2013903.png",
+        "sourceRegions": "vn"
+      }
+    },
+    {
+      "id": "flower-festival",
+      "name": "Lễ hội hoa",
+      "coins": 199,
+      "tiktokGiftId": "6769",
+      "file": "icons/flower-festival.png",
+      "transparentFile": "transparent/flower-festival.webp",
+      "sha256": "4878c13c4dd6ddb0032fcf7a779dd3e32388d7161b45e88d91f8cc3b4acaa198",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://webcast.tiktok.com/webcast/gift/list/",
+        "sourceCatalog": "tiktok-archive-20261106",
+        "catalogName": "Flower Festival",
+        "catalogCoins": 199,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/9bfe63e39b581a69ff944758c3eae5a0~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "heart-hands",
+      "name": "Thả tim",
+      "coins": 100,
+      "tiktokGiftId": "5660",
+      "file": "icons/heart-hands.png",
+      "transparentFile": "transparent/heart-hands.webp",
+      "sha256": "56cb616212f57148205d2cd6f928e30b10612e6024d4f522712615cadda235a9",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-06"
+    },
+    {
+      "id": "peekaboo",
+      "name": "Ú òa, Huynh đệ nà",
+      "coins": 199,
+      "tiktokGiftId": "1402973",
+      "file": "icons/peekaboo.png",
+      "transparentFile": "transparent/peekaboo.webp",
+      "sha256": "5872ef3126c6e0951fb16d6b61c1d7c7f6cf90397300da92693fcede962d9200",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Peeka-Bro",
+        "catalogCoins": 199,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/47cbbf9b21a4e25a00b7f5d10e5f558d.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "heart-for-you",
+      "name": "Thả tim cho tôi",
+      "coins": null,
+      "tiktokGiftId": "7934",
+      "file": "icons/heart-for-you.png",
+      "transparentFile": "transparent/heart-for-you.webp",
+      "sha256": "1cfdbfc410093f001737b8d400124c9c40c45e43e0ec1fb7ac9160f1c7c93932",
+      "priceStatus": "hidden",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "heart me",
+        "catalogCoins": 1,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Heart%20Me%207934.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "tgif",
+      "name": "TGIF",
+      "coins": 1,
+      "tiktokGiftId": "6592",
+      "file": "icons/tgif.png",
+      "transparentFile": "transparent/tgif.webp",
+      "sha256": "ea4834e96bfb877246e7c9316b1d8abe01a76962ebfa84e6037d605d73637d1f",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://bettertok.app/tools/gift-calculator",
+        "sourceCatalog": "bettertok-catalog-20251226",
+        "catalogName": "TGIF",
+        "catalogCoins": 1,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/2734231d880b5cd20149f4cc8c760279~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "mantap",
+      "name": "Mantap",
+      "coins": 1,
+      "tiktokGiftId": "1167779",
+      "file": "icons/mantap.png",
+      "transparentFile": "transparent/mantap.webp",
+      "sha256": "371d5ff5fa5cce1902c0ae72b056aa3c70846ed2e6aac60cb08dd4d32d928c2b",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Mantap",
+        "catalogCoins": 1,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/b80f9a9d4fd2c611dfcc96c4b959fbaa.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "hat-mustache",
+      "name": "Mũ và ria mép",
+      "coins": 99,
+      "tiktokGiftId": "6427",
+      "file": "icons/hat-mustache.png",
+      "transparentFile": "transparent/hat-mustache.webp",
+      "sha256": "cd9551563e258f356842f2cbbbfac35889211fdc87331a7fdd996508e3277d83",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "hat and mustache",
+        "catalogCoins": 99,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Hat%20and%20Mustache%206427.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "free-music",
+      "name": "Nhạc tự do",
+      "coins": 1,
+      "tiktokGiftId": "19441",
+      "file": "icons/free-music.png",
+      "transparentFile": "transparent/free-music.webp",
+      "sha256": "f8a88efabe30e4991f1f7953b4f46275dcde81af9b0b5dcaac134f632d1a83fc",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "freestyle",
+        "catalogCoins": 1,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Freestyle%2019441.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "old-music",
+      "name": "Nhạc xưa",
+      "coins": 1,
+      "tiktokGiftId": "19439",
+      "file": "icons/old-music.png",
+      "transparentFile": "transparent/old-music.webp",
+      "sha256": "83209db224abe5d04078e73dea6a8b6cad065e50ef5a2d342b17a2dad0c253b0",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "oldies",
+        "catalogCoins": 1,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Oldies%2019439.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "song-letter",
+      "name": "Thư gửi lời bài hát",
+      "coins": 15,
+      "tiktokGiftId": "1329117",
+      "file": "icons/song-letter.png",
+      "transparentFile": "transparent/song-letter.webp",
+      "sha256": "78e7ce7e629bd14eccb8b753b34a7aa9f0ab429166befba490a37d6e53dc93a5",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Lyric Mail",
+        "catalogCoins": 15,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/8f666cf5d61636ff963c0633679e9c58.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "love-at-sight",
+      "name": "Nhìn là mê",
+      "coins": 10,
+      "tiktokGiftId": "544253",
+      "file": "icons/love-at-sight.png",
+      "transparentFile": "transparent/love-at-sight.webp",
+      "sha256": "4c3a8c76f9ab32fe6e70fd6b1656167794179d04d3d21924c12e4deced945fe4",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "I Like What I See",
+        "catalogCoins": 10,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/2e7a07951feb039c2428fa0de0096481.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "star-congrats",
+      "name": "Chúc mừng Ngôi sao cũ…",
+      "coins": 15,
+      "tiktokGiftId": "626056",
+      "file": "icons/star-congrats.png",
+      "transparentFile": "transparent/star-congrats.webp",
+      "sha256": "1c07c5a52794dc631e274296ebc77c2d45289cf3118485eca1ca1e36a9daa25c",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Kudos for My Star",
+        "catalogCoins": 15,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/538dd8c1904f795fced4ae91f0a2aab0.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "bouquet",
+      "name": "Bó hoa",
+      "coins": 100,
+      "tiktokGiftId": "6766",
+      "file": "icons/bouquet.png",
+      "transparentFile": "transparent/bouquet.webp",
+      "sha256": "ba1f4d0326a01adae925e01d62e801edf6aafee3ff871e5ca06bede0858c9761",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "bouquet",
+        "catalogCoins": 100,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Bouquet%206766.png",
+        "sourceRegions": "vn"
+      }
+    },
+    {
+      "id": "balloon-box",
+      "name": "Hộp quà bóng bay",
+      "coins": 100,
+      "tiktokGiftId": "12316",
+      "file": "icons/balloon-box.png",
+      "transparentFile": "transparent/balloon-box.webp",
+      "sha256": "a8fadc45f2f3c06a04ba3ba96b50a0f4f5d826913643bdf05a6398f593e51b00",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "balloon gift box",
+        "catalogCoins": 100,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Balloon%20Gift%20Box%2012316.png",
+        "sourceRegions": "vn"
+      }
+    },
+    {
+      "id": "encore",
+      "name": "Vé yêu cầu diễn thêm",
+      "coins": 5,
+      "tiktokGiftId": "1137702",
+      "file": "icons/encore.png",
+      "transparentFile": "transparent/encore.webp",
+      "sha256": "14263db50c1eb34512540868b2dcbe86d53621598eac6e0af73980227f102c2b",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Encore Ticket",
+        "catalogCoins": 5,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/620bd04e2551f7af28c2355934f3ca65.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "paper-crane",
+      "name": "Hạc giấy",
+      "coins": 99,
+      "tiktokGiftId": "5659",
+      "file": "icons/paper-crane.png",
+      "transparentFile": "transparent/paper-crane.webp",
+      "sha256": "9d4b9432af21d9eb9973a9c8cafb33897776fe752441ee689c8971ecb7cd6dc1",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-06"
+    },
+    {
+      "id": "confetti",
+      "name": "Pháo hoa giấy",
+      "coins": 100,
+      "tiktokGiftId": "5585",
+      "file": "icons/confetti.png",
+      "transparentFile": "transparent/confetti.webp",
+      "sha256": "81d58ca083ccf523d6d1ad972cf1f6b4c29906bf551383e1c258659f770f9601",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Confetti",
+        "catalogCoins": 100,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/472bf660b0804bb37f616d173edb8a9d.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "sape",
+      "name": "Đàn Sape chữa lành",
+      "coins": 99,
+      "tiktokGiftId": "1167772",
+      "file": "icons/sape.png",
+      "transparentFile": "transparent/sape.webp",
+      "sha256": "4b19fcf43a1015f3086c3dcc8284ea36168cfb223147efe214708bac34faa38d",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Healing Sape",
+        "catalogCoins": 99,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/ebe8b2d7b0704c878b8105ccd84f041a.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "pk-wand",
+      "name": "Đũa thần PK",
+      "coins": 100,
+      "tiktokGiftId": "14046",
+      "file": "icons/pk-wand.png",
+      "transparentFile": "transparent/pk-wand.webp",
+      "sha256": "7e4cf3eb7dd3abe673cad00f647ba3b6c05873e8ef2df9a35351801ca8e223f0",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "match wand",
+        "catalogCoins": 100,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Match%20Wand%2014046.png",
+        "sourceRegions": "vn"
+      }
+    },
+    {
+      "id": "mushroom",
+      "name": "Nấm ngân nga",
+      "coins": 99,
+      "tiktokGiftId": "170506",
+      "file": "icons/mushroom.png",
+      "transparentFile": "transparent/mushroom.webp",
+      "sha256": "8169a8d5ff45353e1a6bdd989f775fa73027f6d7c4cd90ee0c4d963f1f70364d",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Singing Mushroom",
+        "catalogCoins": 99,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/072a4e4c2f4435282354492360e16571.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "family",
+      "name": "Gia đình",
+      "coins": 90,
+      "tiktokGiftId": "17666",
+      "file": "icons/family.png",
+      "transparentFile": "transparent/family.webp",
+      "sha256": "b742a08f6bb5e506cbe9732405748880901c72d67d726fce61108d54ec3a7ac9",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "family",
+        "catalogCoins": 90,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Family%2017666.png",
+        "sourceRegions": "vn"
+      }
+    },
+    {
+      "id": "pink-heart",
+      "name": "Tim",
+      "coins": 199,
+      "tiktokGiftId": "5586",
+      "file": "icons/pink-heart.png",
+      "transparentFile": "transparent/pink-heart.webp",
+      "sha256": "2bd4b3c5a889de0534d6fdc04caaa84b73c6fabbf6bf2b9fe88d71d4b6e9fdbf",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "hearts",
+        "catalogCoins": 199,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Hearts%205586.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "pearl-bells",
+      "name": "Chùm chuông ngọc trai",
+      "coins": 99,
+      "tiktokGiftId": "437561",
+      "file": "icons/pearl-bells.png",
+      "transparentFile": "transparent/pearl-bells.webp",
+      "sha256": "e0881637045b7198af74ceb56e53a2d81185678d5532e31c3895fe32e06dad2a",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Pearl Chime",
+        "catalogCoins": 99,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/a2c0c1ccd1262e8aad4d2f6e5ebc8585.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "takoyaki",
+      "name": "Takoyaki",
+      "coins": 88,
+      "tiktokGiftId": "17044",
+      "file": "icons/takoyaki.png",
+      "transparentFile": "transparent/takoyaki.webp",
+      "sha256": "40af1266bba84b3bbcfea05f57b9a00d5018ecb0d2ff69ea3d6104dbd9076be4",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "takoyaki",
+        "catalogCoins": 88,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Takoyaki%2017044.png",
+        "sourceRegions": "vn"
+      }
+    },
+    {
+      "id": "bloom-melody",
+      "name": "Giai điệu nở hoa",
+      "coins": 99,
+      "tiktokGiftId": "170507",
+      "file": "icons/bloom-melody.png",
+      "transparentFile": "transparent/bloom-melody.webp",
+      "sha256": "1996f7c7bf587946dd04b0c828c9584e8cb1e49d6738faff5ee28997d367b933",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Bloom Melody",
+        "catalogCoins": 99,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/96bde97172e9ad387dac78b7e2bd0354.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "leon-lion",
+      "name": "Leon và Sư tử",
+      "coins": 34000,
+      "tiktokGiftId": "7823",
+      "file": "icons/leon-lion.png",
+      "transparentFile": "transparent/leon-lion.webp",
+      "sha256": "26fc4dedbcfea8864e59267a945bfa5261f3943058e1b8904a0b9b1b3eeb2fb6",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "leon and lion",
+        "catalogCoins": 34000,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Leon%20and%20Lion%207823.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "qanun",
+      "name": "Qanun hoàng cung",
+      "coins": 99,
+      "tiktokGiftId": "1329196",
+      "file": "icons/qanun.png",
+      "transparentFile": "transparent/qanun.webp",
+      "sha256": "b58a4e07bac4c1d525f4162298a1d7af29166b0930013243c2dbb0dbe846b843",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Palace Qanun",
+        "catalogCoins": 99,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/d183012dfdb42b837c9bec23f88e0fd7.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "tiktok-stars",
+      "name": "TikTok Stars",
+      "coins": 39999,
+      "tiktokGiftId": "8582",
+      "file": "icons/tiktok-stars.png",
+      "transparentFile": "transparent/tiktok-stars.webp",
+      "sha256": "ea58514b38d6dd30aa1b4cac78f7749710710a27f585e78f40919665284b5a95",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "tiktok stars",
+        "catalogCoins": 39999,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/TikTok%20Stars%208582.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "clarinet",
+      "name": "Clarinet nhún nhảy",
+      "coins": 149,
+      "tiktokGiftId": "282718",
+      "file": "icons/clarinet.png",
+      "transparentFile": "transparent/clarinet.webp",
+      "sha256": "398c4dc23979482daafa544df9c9cec5252f1fe56e94be5d136add08d2130db2",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Groove Clarinet",
+        "catalogCoins": 149,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/334eaf60d723d771bf9e839516ab3fb3.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "love-glasses",
+      "name": "Cặp kính tình yêu",
+      "coins": 149,
+      "tiktokGiftId": "19168",
+      "file": "icons/love-glasses.png",
+      "transparentFile": "transparent/love-glasses.webp",
+      "sha256": "bcbd1925fca2efc7cf571fcfe9886cf0046143f0389b3291574ff0bebc5969e2",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "love glasses",
+        "catalogCoins": 149,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Love%20Glasses%2019168.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "lion",
+      "name": "Sư tử",
+      "coins": 29999,
+      "tiktokGiftId": "6369",
+      "file": "icons/lion.png",
+      "transparentFile": "transparent/lion.webp",
+      "sha256": "75f2ee43aaecbd8e4a3e59c0a340e743e28f4199a5868cb2fe4ea0b891993942",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "lion",
+        "catalogCoins": 29999,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Lion%206369.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "leon-cat",
+      "name": "Chú mèo Leon",
+      "coins": 4888,
+      "tiktokGiftId": "6646",
+      "file": "icons/leon-cat.png",
+      "transparentFile": "transparent/leon-cat.webp",
+      "sha256": "1b15cad092b2475899e4df46bea37621bd9923d1c40fed2ab2989534955c8e8d",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "leon the kitten",
+        "catalogCoins": 4888,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Leon%20the%20Kitten%206646.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "love-you-199",
+      "name": "Yêu bạn",
+      "coins": 199,
+      "tiktokGiftId": "6671",
+      "file": "icons/love-you-199.png",
+      "transparentFile": "transparent/love-you-199.webp",
+      "sha256": "27dca97d1f3a164218331ed257720034d56a297bc5db2fedcaa12a5ee2fdceb1",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "love you",
+        "catalogCoins": 199,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Love%20You%206671.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "mermaid",
+      "name": "Tiếng vọng Mỹ nhân ngư",
+      "coins": 400,
+      "tiktokGiftId": "1241753",
+      "file": "icons/mermaid.png",
+      "transparentFile": "transparent/mermaid.webp",
+      "sha256": "a3214ec0a0140d09c2209718bcd49d3ebcb875137ba7472522e9f3f8992c5207",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Siren's Echo",
+        "catalogCoins": 400,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/alisg/webcast-sg/resource/7afb8d23216936e5aa29856a92025c2d.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "whale-sam",
+      "name": "Chú cá voi Sam",
+      "coins": 30000,
+      "tiktokGiftId": "8391",
+      "file": "icons/whale-sam.png",
+      "transparentFile": "transparent/whale-sam.webp",
+      "sha256": "7d3adc29734cb3ba885dfa2bbe65982a500fe1bba11516e75e9a2e3e461fdc02",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://www.eulerstream.com/docs/tiktok-gifts-list",
+        "sourceCatalog": "euler-current",
+        "catalogName": "Sam the Whale",
+        "catalogCoins": 30000,
+        "imageUrl": "https://p16-webcast.tiktokcdn.com/img/maliva/webcast-va/f48a1887eb88238738996bb997b31c0f.png~tplv-obj.webp",
+        "sourceRegions": null
+      }
+    },
+    {
+      "id": "dragon-flame",
+      "name": "Ngọn lửa rồng thiêng",
+      "coins": 26999,
+      "tiktokGiftId": "7610",
+      "file": "icons/dragon-flame.png",
+      "transparentFile": "transparent/dragon-flame.webp",
+      "sha256": "84be41eba3645ef909dedca0d8346f91622989d106b74d4862e6ca90395ab39e",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "dragon flame",
+        "catalogCoins": 26999,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Dragon%20Flame%207610.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    },
+    {
+      "id": "swan",
+      "name": "Thiên nga",
+      "coins": 699,
+      "tiktokGiftId": "5897",
+      "file": "icons/swan.png",
+      "transparentFile": "transparent/swan.webp",
+      "sha256": "4708063c32736015467e4ef6dfe02f92df0480a33cd872a66872a967f1477eb0",
+      "priceStatus": "visible",
+      "idVerifiedOn": "2026-11-07",
+      "idEvidence": {
+        "checkedOn": "2026-11-07",
+        "sourceUrl": "https://tiktokgame.vn/gift/index.php",
+        "sourceCatalog": "game-current",
+        "catalogName": "swan",
+        "catalogCoins": 699,
+        "imageUrl": "https://tiktokgame.vn/gift/uploads/Swan%205897.png",
+        "sourceRegions": "es th my jp id tw kr us vn"
+      }
+    }
+  ]
+}

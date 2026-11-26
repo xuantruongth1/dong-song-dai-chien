@@ -1,0 +1,34 @@
+{
+  "name": "dong-song-dai-chien",
+  "version": "0.4.1",
+  "private": true,
+  "type": "module",
+  "description": "Game câu cá TikTok LIVE trên dòng sông 3D, chạy tại máy chủ kênh",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "check": "node tools/check.mjs",
+    "desktop": "node tools/run-desktop.cjs",
+    "build:desktop": "node tools/build-desktop.cjs",
+    "build:protected": "node tools/build-protected.cjs",
+    "verify:protected": "node tools/verify-protected.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "msedge-tts": "2.1.1",
+    "three": "0.186.1",
+    "tiktok-live-connector": "2.5.0",
+    "ws": "8.22.0"
+  },
+  "devDependencies": {
+    "@electron/asar": "3.4.1",
+    "@electron/fuses": "1.8.0",
+    "bytenode": "2.1.0",
+    "electron": "45.2.1",
+    "electron-builder": "26.18.0",
+    "esbuild": "0.28.2",
+    "javascript-obfuscator": "5.9.0"
+  }
+}

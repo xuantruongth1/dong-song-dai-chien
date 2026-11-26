@@ -1,0 +1,26 @@
+{
+  "license": "CC0-1.0",
+  "convertedOn": "2026-11-24",
+  "models": [
+    {
+      "id": "male",
+      "source": "fumiriya.vrm",
+      "title": "Sakurada Fumiriya",
+      "bytesBefore": 108858344,
+      "bytesAfter": 13990156,
+      "triangles": 39548,
+      "vertices": 29352,
+      "bones": 54
+    },
+    {
+      "id": "female",
+      "source": "shino.vrm",
+      "title": "Sendagaya Shino",
+      "bytesBefore": 49759460,
+      "bytesAfter": 10008616,
+      "triangles": 31211,
+      "vertices": 22967,
+      "bones": 54
+    }
+  ]
+}

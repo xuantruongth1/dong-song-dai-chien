@@ -1,0 +1,10 @@
+node_modules/
+data/
+.qa/
+*.log
+.desktop-stage/
+.protected-stage/
+release/
+desktop-installed/
+
+.local-data/

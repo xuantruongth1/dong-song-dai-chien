@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102d29">
+  <title>Dòng Sông Đại Chiến · Overlay LIVE</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/river-overlay.css">
+  <script type="importmap">{"imports":{"three":"/vendor/three/three.module.js","three/addons/":"/vendor/three/addons/"}}</script>
+</head>
+<body class="overlay-body natural-river">
+  <canvas id="river" aria-label="Dòng sông câu cá 3D"></canvas>
+  <div id="stage">
+    <div class="scene-vignette"></div>
+    <header class="live-header">
+      <div class="header-eyebrow"><span class="tiny-diamond"></span> CẦN THỦ KHẮP MUÔN NƠI <span class="tiny-diamond"></span></div>
+      <h1><span>DÒNG SÔNG</span><strong>ĐẠI CHIẾN</strong></h1>
+      <div class="header-meta"><span id="mode-chip" class="meta-chip is-demo"><i></i> CHẾ ĐỘ THỬ</span><span id="camera-chip" class="meta-chip">◉ CAMERA DẠO SÔNG</span></div>
+      <div class="river-summary"><span><b id="active-count">0</b> cần thủ</span><i></i><span><b id="total-weight">0</b> kg đã câu</span></div>
+    </header>
+
+    <aside class="river-leaders glass-panel" id="leader-panel">
+      <div class="mini-heading"><svg class="leader-crown" viewBox="0 0 32 26" aria-hidden="true"><path d="M4 7 10 13 16 3 22 13 28 7 25 22H7Z" fill="currentColor"/><path d="M8 25H24" fill="none" stroke="currentColor" stroke-width="2"/></svg> BÁ CHỦ DÒNG SÔNG</div>
+      <ol id="leader-list"></ol>
+      <div class="record-strip"><span>✧ KỶ LỤC SÔNG</span><strong id="record-value">Chờ cần thủ đầu tiên</strong></div>
+    </aside>
+    <aside class="room-heart-strip glass-panel" id="room-heart-strip"><div><span>♥ THẢ TIM GỌI CÁ</span><strong id="heart-bonus">+0% trợ lực</strong></div><div class="heart-track"><i id="heart-fill"></i></div><p id="heart-count">0 / 1.000 tim trong 60 giây</p></aside>
+    <aside class="catch-feed" id="catch-feed" aria-live="polite"></aside>
+    <div class="voice-caption" id="voice-caption" hidden><span>♫ MC</span><p id="voice-caption-text"></p></div>
+
+    <section class="fight-alert" id="fight-alert" hidden>
+      <span class="alert-kicker" id="fight-kicker">PHA CÂU NỔI BẬT</span>
+      <strong id="fight-title">CÁ LỚN CẮN CÂU!</strong>
+      <span class="fight-target" id="fight-target"></span>
+    </section>
+
+    <section class="catch-result glass-panel" id="catch-result" aria-live="polite" hidden>
+      <i class="frame-corner tl" aria-hidden="true"></i><i class="frame-corner tr" aria-hidden="true"></i><i class="frame-corner bl" aria-hidden="true"></i><i class="frame-corner br" aria-hidden="true"></i>
+      <div class="result-medallion" aria-hidden="true">
+        <svg class="result-fish-emblem" viewBox="0 0 120 80"><path d="M32 40C43 15 75 9 96 28L111 22 107 37 112 48 96 52C73 72 43 65 32 43L10 62 14 40 10 18Z"/><path d="M53 24 64 8 79 20 69 27M51 56 64 72 79 59 69 52"/><circle cx="88" cy="34" r="4" fill="#533719"/><path d="M72 26Q60 41 73 56M46 28Q55 40 45 53" fill="none" stroke="#956d2e" stroke-width="3"/></svg>
+        <span id="result-symbol" class="result-symbol">✦</span>
+      </div>
+      <span class="result-record" id="result-record" hidden>♛ KỶ LỤC MỚI</span>
+      <span id="result-kicker" class="result-kicker">ĐÃ KÉO CÁ LÊN!</span>
+      <strong id="result-name"></strong>
+      <div id="result-weight" class="result-weight"></div>
+      <p id="result-owner"></p>
+    </section>
+
+    <section class="fight-meter glass-panel" id="fight-meter" hidden>
+      <div class="meter-caption"><span>TRỢ LỰC CHO <b id="vote-player"></b></span><span id="fight-clock">8 GIÂY</span></div>
+      <div class="vote-counts"><strong class="vote-giat">KÉO <b id="giat-count">0</b></strong><span id="catch-chance"></span><strong class="vote-hut">HỤT <b id="hut-count">0</b></strong></div>
+      <div class="vote-track"><div id="vote-fill"></div><i></i></div>
+      <p>Bình luận <b>KÉO</b> để giúp · <b>HỤT</b> để tạo sóng</p>
+    </section>
+
+    <section class="angler-card glass-panel" id="angler-card" hidden>
+      <div class="angler-monogram" id="angler-monogram">N</div>
+      <div><span id="angler-context">CAMERA ĐANG THEO</span><strong id="angler-name"></strong><p id="angler-stats"></p><div class="angler-baits" id="angler-baits"></div></div>
+    </section>
+
+    <aside class="gift-board glass-panel world-only-reference" id="gift-board" aria-hidden="true" hidden>
+      <div class="gift-heading"><div><span class="section-kicker">MỒI TỐT · DỄ GẶP CÁ LỚN</span><h2>TẶNG QUÀ · NHẬN MỒI</h2></div><span id="gift-page" class="page-dot">1 / 1</span></div>
+      <div id="gift-rows" class="gift-rows"><p class="waiting-copy">Đang tải bảng quà…</p></div>
+      <div class="rod-progress"><div><span id="rod-progress-label">Tích lũy xu để nâng cần câu</span><strong id="rod-progress-count">6 CẤP CẦN</strong></div><div class="rod-track"><i id="rod-progress-fill"></i></div></div>
+    </aside>
+
+    <aside class="play-guide glass-panel world-only-reference" id="play-guide" aria-hidden="true" hidden>
+      <div class="guide-heading"><span class="gold">✧</span> BÌNH LUẬN ĐỂ CHƠI</div>
+      <div class="guide-grid">
+        <div><b>CÂU</b><span>Vào sông miễn phí</span></div>
+        <div><b>TÌM TÔI</b><span>Camera đến chỗ bạn</span></div>
+        <div><b>KÉO</b><span>Trợ lực kéo cá</span></div>
+        <div><b>HỤT</b><span>Tạo sóng ngược</span></div>
+      </div>
+      <p class="guide-heart">♥ <b>THẢ TIM</b> · Tăng cơ hội lên cá</p>
+    </aside>
+    <div class="notice-toast" id="notice-toast" hidden></div>
+    <div class="connection-ribbon" id="connection-ribbon">Đang nối tới dòng sông…</div>
+    <div class="safe-frame" id="safe-frame" hidden><span>VÙNG HIỂN THỊ AN TOÀN</span></div>
+  </div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

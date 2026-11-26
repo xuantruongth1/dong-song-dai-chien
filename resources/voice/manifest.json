@@ -1,0 +1,9 @@
+{
+  "voices": [
+    "vi-VN-NamMinhNeural",
+    "vi-VN-HoaiMyNeural"
+  ],
+  "available": 14,
+  "failures": 0,
+  "description": "Only generic MC lines. No names or personal recordings."
+}
